@@ -79,7 +79,7 @@ endif()
 if(NOT LIBASSH_FOUND)
     ExternalProject_Add(
         libassh
-        URL http://download.savannah.nongnu.org/releases/libassh/libassh-1.1.tar.gz
+        URL https://download.savannah.nongnu.org/releases/libassh/libassh-1.1.tar.gz
         URL_HASH MD5=94aae559e6b174b2b00e344186a69534
         DOWNLOAD_NO_PROGRESS ON
         DOWNLOAD_EXTRACT_TIMESTAMP ON
@@ -102,7 +102,7 @@ endif()
 if(NOT LIBEV_FOUND)
     ExternalProject_Add(
         libev
-        URL http://dist.schmorp.de/libev/Attic/libev-4.33.tar.gz
+        URL https://dist.schmorp.de/libev/Attic/libev-4.33.tar.gz
         URL_HASH MD5=a3433f23583167081bf4acdd5b01b34f
         DOWNLOAD_NO_PROGRESS ON
         DOWNLOAD_EXTRACT_TIMESTAMP ON

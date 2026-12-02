@@ -21,8 +21,8 @@ The project has two optional dependencies:
 If those are not present, the build script will try to download and build them.
 
 The download locations are:
-  * libassh: http://download.savannah.nongnu.org/releases/libassh/libassh-1.1.tar.gz
-  * libev: http://dist.schmorp.de/libev/Attic/libev-4.33.tar.gz
+  * libassh: https://download.savannah.nongnu.org/releases/libassh/libassh-1.1.tar.gz
+  * libev: https://dist.schmorp.de/libev/Attic/libev-4.33.tar.gz
 
 **NOTE:** the build script builds static versions of the downloaded libraries.
 
